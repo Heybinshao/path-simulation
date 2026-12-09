@@ -1,4 +1,4 @@
-# 🛤️ 路径模拟自检法（path-simulation） ![版本](https://img.shields.io/badge/版本-v3.0.0-blue) ![许可证](https://img.shields.io/badge/许可证-CC%20BY--NC%204.0-green)
+# 🛤️ 路径模拟自检法（path-simulation） ![版本](https://img.shields.io/badge/版本-v3.0.1-blue) ![许可证](https://img.shields.io/badge/许可证-CC%20BY--NC%204.0-green)
 
 > Path Simulation — verify your skill / workflow / tutorial by walking real user paths, not just checking structure.
 
