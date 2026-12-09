@@ -1,7 +1,7 @@
 ---
 name: path-simulation
-description: "【路径模拟】写完 workflow/skill/方案后、或执行带代码的方案前找卡点。走一遍、走查、自检"
-version: 2.9.1
+description: "【路径模拟】写完 workflow/skill/方案后、或执行带代码的方案前找卡点。场景枚举、走一遍、走查、自检"
+version: 2.9.2
 license: CC BY-NC 4.0
 author: 彬少
 platforms: [linux, macos, windows]
@@ -9,6 +9,7 @@ metadata:
   hermes:
     tags: [quality, verification, workflow, skill, testing]
     category: binshao
+    size_class: 判据密集型（8e 两档线归属：主体为成套阈值判据，案例占比 3.5% 不值外迁；实测 8.3K 字符/19.6KB）
 ---
 
 # 路径模拟自检法
@@ -76,6 +77,8 @@ metadata:
 从实际用户可能的说法里选，不要自创。**优先从步骤 0 的场景矩阵里挑「有指引」的行当路径入口**（矩阵「无指引」的行此时应已补过）。常见入口：
 
 > 若指定的被测对象文件/路径不存在或无法读取，提示使用者重选有效入口，不进入走查（异常兜底，呼应风险路径 #6）。被测对象或其 references 读取报 Binary 时勿放弃——多为 read_file 对 UTF-8 的误判，用 `python3 -c "print(open('<path>','rb').read().decode('utf-8'))"` 直读。
+>
+> 被测对象体量超大（如 SKILL.md >30K 字符）时**分段读、分段走**，轨迹按段记录——不因体量放弃走查，也不整本一次性塞进上下文。
 
 - 标准路径：用户按文档预期的方式使用
 - 跳过路径：用户跳过某步或直接要求结果
