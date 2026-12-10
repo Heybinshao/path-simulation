@@ -1,6 +1,6 @@
 # 路径模拟（Path Simulation）
 
-![版本](https://img.shields.io/badge/版本-v3.0.4-blue) ![许可证](https://img.shields.io/badge/许可证-CC%20BY--NC%204.0-green)
+![版本](https://img.shields.io/badge/版本-v3.0.5-blue) ![许可证](https://img.shields.io/badge/许可证-CC%20BY--NC%204.0-green)
 
 > 写完工作流、开发方案、教程或提示词，别只靠「通读一遍」检查——让 AI 假装成真实用户从头走到尾，把会卡住的地方提前踩出来。
 

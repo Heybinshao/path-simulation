@@ -1,7 +1,7 @@
 ---
 name: path-simulation
 description: "【路径模拟】写完 workflow/方案/教程/提示词或执行代码方案前找卡点。场景枚举、走查、路径模拟自检"
-version: 3.0.4
+version: 3.0.5
 license: CC BY-NC 4.0
 author: 彬少
 platforms: [linux, macos, windows]
