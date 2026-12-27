@@ -1,6 +1,6 @@
 # 路径模拟（Path Simulation）
 
-![版本](https://img.shields.io/badge/版本-v3.1.0-blue) ![许可证](https://img.shields.io/badge/许可证-CC%20BY--NC%204.0-green)
+![版本](https://img.shields.io/badge/版本-v3.1.2-blue) ![许可证](https://img.shields.io/badge/许可证-CC%20BY--NC%204.0-green)
 
 > 写完工作流、开发方案、教程或提示词，别只靠「通读一遍」检查——让 AI 假装成真实用户从头走到尾，把会卡住的地方提前踩出来。
 
@@ -124,7 +124,7 @@ git clone https://github.com/Heybinshao/path-simulation.git ~/.hermes/skills/pat
 path-simulation/
 ├── SKILL.md                     # 给 AI 读的完整执行说明
 └── references/
-    ├── path-types.md            # 7 种常用测试路线 + 从真实失败对话取材的方法
+    ├── path-types.md            # 7 种常用测试路线 + 4 类权限/多角色高发风险路径 + 从真实失败对话取材的方法
     ├── report-template.md       # 走查报告模板 & 独立的修复记录格式
     └── walkthrough.md           # 1 个完整走查范例 + 本 Skill 改版后的 4 条自测用例
 ```
